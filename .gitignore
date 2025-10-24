@@ -1,0 +1,17 @@
+# node_modules e logs
+node_modules/
+*.log
+npm-debug.log*
+
+# Arquivos de ambiente
+.env
+.env.*
+
+# Arquivos gerados pelo Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
